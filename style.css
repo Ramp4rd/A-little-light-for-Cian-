@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background:#0f172a;
+    color:white;
+}
+
+.hidden{
+    display:none;
+}
+
+#cover{
+    height:100vh;
+    background:url('assets/background.jpg');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.content p{
+    max-width:700px;
+    line-height:1.8;
+    font-size:1.2rem;
+}
+
+button{
+    margin-top:35px;
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    background:#ffd166;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+#mainContent{
+    padding:80px 20px;
+}
+
+.letter,
+.quote,
+.ldr,
+.strong,
+.envelopeSection,
+.ending{
+    max-width:900px;
+    margin:auto;
+    margin-bottom:120px;
+    text-align:center;
+}
+
+.letter h2{
+    margin-bottom:30px;
+}
+
+#typing{
+    line-height:2;
+    font-size:1.1rem;
+}
+
+.quote h2{
+    color:#ffd166;
+    margin-bottom:20px;
+}
+
+.line{
+    display:inline-block;
+    width:180px;
+    height:3px;
+    background:#ffd166;
+    margin:0 15px;
+    vertical-align:middle;
+}
+
+#letterBox{
+    margin-top:30px;
+    background:white;
+    color:black;
+    padding:40px;
+    border-radius:20px;
+    line-height:2;
+}
+
+.ending h2{
+    color:#ffd166;
+    line-height:1.8;
+}
